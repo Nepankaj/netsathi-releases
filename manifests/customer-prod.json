@@ -1,10 +1,10 @@
 {
-  "version": "6.0.1",
-  "build": 15,
-  "sha256": "7b0e56344f1d64e3b3cb6f783a584ba2accafad23efc029300dda73d09ced535",
-  "size": 74253146,
-  "url": "https://github.com/Nepankaj/netsathi-releases/releases/download/v6.0.1/customer-prod-6.0.1-15.apk",
+  "version": "6.0.2",
+  "build": 16,
+  "sha256": "d57c811bd1fbab91f23d5d822703e1ed72a96cb78a4f57219b49e670b106e6cc",
+  "size": 74253142,
+  "url": "https://github.com/Nepankaj/netsathi-releases/releases/download/v6.0.2/customer-prod-6.0.2-16.apk",
   "min_build": 13,
-  "notes": "- After a visit, rate the technician who came\n- When you rate a visit, tick what it was like from a list\n- See which technician is coming for your open complaint, on Home\n- Open any bill as a PDF\n- Pay an unpaid bill from its card, where your provider takes payments in the app\n- A bill your provider lets you pay later says how much to add to your wallet, and by which day\n- Choose which notices you get\n- Most pages update by themselves; pull any page down to refresh it\n- What you typed stays in the form when a save fails\n- Fixed: some phones could not sign in after the move to the new server",
+  "notes": "- Fixed: a wallet QR page that couldn't be read when it opened now tries again by itself\n- Fixed: buttons stay off until what you pressed has finished",
   "package": "np.netsathi.customer"
 }
