@@ -1,10 +1,10 @@
 {
-  "version": "0.2.4",
-  "build": 11,
-  "sha256": "295f2357e938b195bba2c7fa9dab1a69f3c452969e9899e94fddd154da5c7319",
-  "size": 72362993,
-  "url": "https://github.com/Nepankaj/netsathi-releases/releases/download/v0.2.4/customer-prod-0.2.4-11.apk",
-  "min_build": 0,
-  "notes": "NetSathi apps 0.2.4\n\n- The manager's day: each type's tickets and what each person did, one day at a time, back a week; every number opens its tickets, and a person's day unfolds into their steps\n- A closed ticket says how it ended: back online, the technician's report, the office's reason, renewed or collected\n- Send to field and Send to office, with the reason asked on the page; a sent ticket is released to wait on that side\n- A technician sends a job that is not field work to the office, and raises another ticket from the job with the customer filled in\n- A No-internet complaint shows what the portal and the fibre said when it was raised, with Read again and Router is on\n- Resolved on a complaint, and It works now in the customer app: the complaint closes on its own once the line has stayed up, and says when\n- The office changes a ticket's category; a technician raises another ticket instead",
+  "version": "6.0.1",
+  "build": 15,
+  "sha256": "7b0e56344f1d64e3b3cb6f783a584ba2accafad23efc029300dda73d09ced535",
+  "size": 74253146,
+  "url": "https://github.com/Nepankaj/netsathi-releases/releases/download/v6.0.1/customer-prod-6.0.1-15.apk",
+  "min_build": 13,
+  "notes": "- After a visit, rate the technician who came\n- When you rate a visit, tick what it was like from a list\n- See which technician is coming for your open complaint, on Home\n- Open any bill as a PDF\n- Pay an unpaid bill from its card, where your provider takes payments in the app\n- A bill your provider lets you pay later says how much to add to your wallet, and by which day\n- Choose which notices you get\n- Most pages update by themselves; pull any page down to refresh it\n- What you typed stays in the form when a save fails\n- Fixed: some phones could not sign in after the move to the new server",
   "package": "np.netsathi.customer"
 }
